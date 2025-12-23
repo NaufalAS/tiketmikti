@@ -1,3 +1,3 @@
-package helper
+	package helper
 
-type CustomResponse map[string]interface{}
+	type CustomResponse map[string]interface{}
